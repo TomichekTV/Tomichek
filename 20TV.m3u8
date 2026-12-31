@@ -1,8 +1,6 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
 
 
-#EXTINF:-1 tvg-logo="https://dl.dropbox.com/scl/fi/296ao58ew749e6axd3wsz/update_warning.png?rlkey=aa36zt0rr2p4jl2j70y4m0qxu" group-title="ТЕЛЕКАНАЛЫ HD-FHD",НЕОБХОДИМО ОБНОВИТЬ TOMICHEK TV ДО ВЕРСИИ ver.9.9.9
-https://dl.dropbox.com/scl/fi/kbqr03mvoqdfqxn72pd08/Video_feedback.mp4?rlkey=serss7ckt4ev1vdu4c2guxxz7&.mp4
 #EXTINF:-1 tvg-logo="https://i127.fastpic.org/big/2026/0608/4e/2a2761775f5e45787b7841ab0154fd4e.png" group-title="ТЕЛЕКАНАЛЫ HD-FHD",НАПИСАТЬ РАЗРАБОТЧИКУ В What`s App
 https://dl.dropbox.com/scl/fi/kbqr03mvoqdfqxn72pd08/Video_feedback.mp4?rlkey=serss7ckt4ev1vdu4c2guxxz7&.mp4
 #EXTINF:-1 tvg-logo="https://i127.fastpic.org/big/2026/0608/69/64e8400ade2f3b5fe72aab70e70c6569.png"group-title="ТЕЛЕКАНАЛЫ HD-FHD",НАПИСАТЬ РАЗРАБОТЧИКУ В MAX!
@@ -11,8 +9,6 @@ https://dl.dropbox.com/scl/fi/cj9hmsmczcbh1cjlfef3k/Feedback_2027.mp4?rlkey=ydqm
 
 
 
-#EXTINF:-1 group-title="ТЕЛЕКАНАЛЫ HD-FHD" tvg-logo="https://i127.fastpic.org/big/2026/0608/1b/777d0bc117a0ac69527465a6624ba11b.png",Первый канал (+7)
-http://185.221.213.254/live/stream113.php?seg=9xlA-fS6Rgaoabk-0t2EwILVRFc235tUNU9DRXJKAXWJpW0p29gVwUEqqnuiCcUs-CbthoHquhCu6Ghy4vH2Cw&token=T2xlZzIxNTI2OldPUkxELVNPQ0hJ&|User-Agent=1/.index.m3u8
 #EXTINF:-1 group-title="ТЕЛЕКАНАЛЫ HD-FHD" tvg-logo="https://i127.fastpic.org/big/2026/0608/1b/777d0bc117a0ac69527465a6624ba11b.png",Первый канал (+7) (резерв)
 http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_7.m3u8
 #EXTINF:-1 group-title="ТЕЛЕКАНАЛЫ HD-FHD" tvg-logo="https://dl.dropbox.com/scl/fi/trasxjc36jui9h2fl1ihe/gubernia-3.png?rlkey=7jxkiwtymxxzj48f59wvm2cu6&dl=0",Губерния (+7)
